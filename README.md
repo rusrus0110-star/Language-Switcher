@@ -38,4 +38,4 @@ Adding a New Language
 Add translations to src/utils/translations.js:
 
 📸 Screenshot
-./screenshot
+./screenshot.png
