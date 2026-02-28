@@ -37,5 +37,4 @@ Customization
 Adding a New Language
 Add translations to src/utils/translations.js:
 
-📸 Screenshot
-./screenshot.png
+![App Screenshot](./screenshot.png)
