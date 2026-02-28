@@ -1,0 +1,26 @@
+export const translations = {
+  en: {
+    title: "Language Switcher",
+    welcome: "Hello!",
+    description: "This is a simple language switcher.",
+    currentLanguage: "English",
+    switchButton: "switch to German",
+    features: "Options:",
+    feature1: "Change language",
+    feature2: "See text update",
+    feature3: "Easy to use",
+    greeting: "Welcome!",
+  },
+  de: {
+    title: "Sprachwechsler",
+    welcome: "Hallo!",
+    description: "Dies ist ein einfacher Sprachwechsler.",
+    currentLanguage: "Deutsch",
+    switchButton: "switch to English",
+    features: "Optionen:",
+    feature1: "Sprache ändern",
+    feature2: "Text aktualisieren",
+    feature3: "Einfach zu bedienen",
+    greeting: "Willkommen!",
+  },
+};

@@ -1,0 +1,63 @@
+.languageToggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.toggleButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggleButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.toggleButton:active {
+  transform: translateY(0);
+}
+
+.flag {
+  font-size: 20px;
+  animation: wave 0.5s ease-in-out;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+.buttonText {
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .toggleButton {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .flag {
+    font-size: 18px;
+  }
+}
